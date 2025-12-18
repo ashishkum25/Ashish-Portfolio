@@ -102,29 +102,42 @@ const navLinks = [
   const techStack = [
     {
       category: "Frontend",
-      items: ["React.js", "Next.js", "TypeScript"],
-    },
-    {
-      category: "Mobile",
-      items: ["React Native", "Expo"],
-    },
-    {
-      category: "Styling",
-      items: ["Tailwind CSS", "Sass", "CSS"],
+      items: ["React.js", "Next.js", "JavaScript", "TypeScript"],
     },
     {
       category: "Backend",
-      items: ["Node.js", "Express", "NestJS", "Hono"],
+      items: ["Node.js", "Express.js", "FastAPI", "Python"],
     },
     {
-      category: "Database",
-      items: ["MongoDB", "PostgreSQL"],
+      category: "Styling & UI",
+      items: ["Tailwind CSS", "CSS3", "HTML5", "Responsive Design"],
     },
     {
-      category: "Dev Tools",
-      items: ["Git", "GitHub", "Docker"],
+      category: "Databases",
+      items: [
+        "MongoDB",
+        "PostgreSQL",
+        "Redis",
+        "PineCone",
+      ],
+    },
+    {
+      category: "DevOps & Cloud",
+      items: [
+        "Docker",
+        "GitHub",
+        "CI/CD",
+        "AWS",
+        "Vercel",
+        "Render",
+      ],
+    },
+    {
+      category: "Development Tools",
+      items: ["Git", "GitHub", "VS Code", "Chrome DevTools"],
     },
   ];
+  
   
   const socials = [
     {
@@ -222,166 +235,96 @@ const navLinks = [
     icon: "/icons/work.svg",
     kind: "folder",
     children: [
-      // ▶️ Project 1
+      // ▶️ Project 1 — Chattrix
       {
-        id: 5,
-        name: "Nike Ecommerce Website Application",
+        id: 2,
+        name: "Chattrix – Real-Time Chat Application",
         icon: "/images/folder.png",
         kind: "folder",
-        position: "top-10 left-5", // icon position inside Finder
-        windowPosition: "top-[5vh] left-5", // optional: Finder window position
+        position: "top-10 left-5",
+        windowPosition: "top-[10vh] left-6",
         children: [
           {
             id: 1,
-            name: "Nike Project.txt",
+            name: "Chattrix Project.txt",
             icon: "/images/txt.png",
             kind: "file",
             fileType: "txt",
             position: "top-5 left-10",
             description: [
-              "The Nike eCommerce website is a sleek and modern platform designed for shopping the latest Nike collections.",
-              "Instead of a simple online store, it delivers an immersive experience with bold visuals, interactive product displays, and smooth navigation.",
-              "Think of it like walking into a flagship Nike store—but right from your phone or laptop.",
-              "It's built with Next.js and Tailwind, ensuring fast performance, responsive design, and a clean, premium look.",
+              "Chattrix is a real-time chat application designed for fast, secure, and seamless communication.",
+              "It supports instant messaging with live updates, creating a smooth conversation experience without page refreshes.",
+              "Think of it as a modern WhatsApp-style web app focused on speed, scalability, and clean UI.",
+              "Built using React, Node.js, Express, and Socket.io with a scalable backend architecture.",
             ],
           },
           {
             id: 2,
-            name: "nike.com",
+            name: "chattrix.app",
             icon: "/images/safari.png",
             kind: "file",
             fileType: "url",
-            href: "https://youtu.be/fZdTYswuZjU?si=Awjl-pIst9e09_UU",
+            href: "https://chattrix-stel.onrender.com",
             position: "top-10 right-20",
           },
           {
-            id: 4,
-            name: "nike.png",
+            id: 3,
+            name: "chattrix.png",
             icon: "/images/image.png",
             kind: "file",
             fileType: "img",
             position: "top-52 right-80",
             imageUrl: "/images/project-1.png",
           },
-          {
-            id: 5,
-            name: "Design.fig",
-            icon: "/images/plain.png",
-            kind: "file",
-            fileType: "fig",
-            href: "https://google.com",
-            position: "top-60 right-20",
-          },
         ],
       },
   
-      // ▶️ Project 2
+      // ▶️ Project 2 — FloodVision
       {
-        id: 6,
-        name: "AI Resume Analyzer",
+        id: 3,
+        name: "FloodVision – Flood Detection System",
         icon: "/images/folder.png",
         kind: "folder",
-        position: "top-52 right-80",
-        windowPosition: "top-[20vh] left-7",
+        position: "top-52 left-80",
+        windowPosition: "top-[30vh] left-6",
         children: [
           {
             id: 1,
-            name: "AI Resume Analyzer Project.txt",
-            icon: "/images/txt.png",
-            kind: "file",
-            fileType: "txt",
-            position: "top-5 right-10",
-            description: [
-              "AI Resume Analyzer is a smart tool that helps you perfect your resume with instant feedback.",
-              "Instead of guessing what recruiters want, you get AI-powered insights on keywords, formatting, and overall impact.",
-              "Think of it like having a career coach—pointing out strengths, fixing weaknesses, and boosting your chances of landing interviews.",
-              "It's built with Next.js and Tailwind, so it runs fast, looks professional, and works seamlessly on any device.",
-            ],
-          },
-          {
-            id: 2,
-            name: "ai-resume-analyzer.com",
-            icon: "/images/safari.png",
-            kind: "file",
-            fileType: "url",
-            href: "https://youtu.be/iYOz165wGkQ?si=R1hs8Legl200m0Cl",
-            position: "top-20 left-20",
-          },
-          {
-            id: 4,
-            name: "ai-resume-analyzer.png",
-            icon: "/images/image.png",
-            kind: "file",
-            fileType: "img",
-            position: "top-52 left-80",
-            imageUrl: "/images/project-2.png",
-          },
-          {
-            id: 5,
-            name: "Design.fig",
-            icon: "/images/plain.png",
-            kind: "file",
-            fileType: "fig",
-            href: "https://google.com",
-            position: "top-60 left-5",
-          },
-        ],
-      },
-  
-      // ▶️ Project 3
-      {
-        id: 7,
-        name: "Food Delivery App",
-        icon: "/images/folder.png",
-        kind: "folder",
-        position: "top-10 left-80",
-        windowPosition: "top-[33vh] left-7",
-        children: [
-          {
-            id: 1,
-            name: "Food Delivery App Project.txt",
+            name: "FloodVision Project.txt",
             icon: "/images/txt.png",
             kind: "file",
             fileType: "txt",
             position: "top-5 left-10",
             description: [
-              "Our Food Delivery App is a fast and convenient way to order meals from your favorite restaurants.",
-              "Instead of making calls or waiting in line, you can browse menus, customize orders, and track deliveries in real time.",
-              "Think of it like having your favorite restaurants in your pocket—ready to deliver anytime, anywhere.",
-              "It’s built with React Native, so it works smoothly on both iOS and Android with a clean, modern design.",
+              "FloodVision is a web-based flood monitoring and visualization platform.",
+              "It helps users understand flood-prone areas using data-driven insights and visual indicators.",
+              "Instead of static reports, it provides an interactive dashboard for better awareness and preparedness.",
+              "Built with modern web technologies focusing on performance, responsiveness, and clarity.",
             ],
           },
           {
             id: 2,
-            name: "food-delivery-app.com",
+            name: "floodvision.app",
             icon: "/images/safari.png",
             kind: "file",
             fileType: "url",
-            href: "https://youtu.be/LKrX390fJMw?si=cExkuVhf2DTV9G2-",
+            href: "https://flood-vision-frontend.vercel.app/",
             position: "top-10 right-20",
           },
           {
-            id: 4,
-            name: "food-delivery-app.png",
+            id: 3,
+            name: "floodvision.png",
             icon: "/images/image.png",
             kind: "file",
             fileType: "img",
             position: "top-52 right-80",
-            imageUrl: "/images/project-3.png",
-          },
-          {
-            id: 5,
-            name: "Design.fig",
-            icon: "/images/plain.png",
-            kind: "file",
-            fileType: "fig",
-            href: "https://google.com",
-            position: "top-60 right-20",
+            imageUrl: "/images/project-2.png",
           },
         ],
       },
     ],
   };
+  
   
   const ABOUT_LOCATION = {
     id: 2,
@@ -397,7 +340,7 @@ const navLinks = [
         kind: "file",
         fileType: "img",
         position: "top-10 left-5",
-        imageUrl: "/images/adrian.jpg",
+        imageUrl: "/images/ashish.jpg",
       },
       {
         id: 2,
@@ -406,7 +349,7 @@ const navLinks = [
         kind: "file",
         fileType: "img",
         position: "top-28 right-72",
-        imageUrl: "/images/adrian-2.jpg",
+        imageUrl: "/images/ashish-2.jpg",
       },
       {
         id: 3,
@@ -415,7 +358,7 @@ const navLinks = [
         kind: "file",
         fileType: "img",
         position: "top-52 left-80",
-        imageUrl: "/images/adrian-3.jpeg",
+        imageUrl: "/images/ashish-3.jpeg",
       },
       {
         id: 4,
@@ -425,13 +368,13 @@ const navLinks = [
         fileType: "txt",
         position: "top-60 left-5",
         subtitle: "Meet the Developer Behind the Code",
-        image: "/images/adrian.jpg",
+        image: "/images/ashish.jpg",
         description: [
-          "Hey! I’m Adrian 👋, a web developer who enjoys building sleek, interactive websites that actually work well.",
-          "I specialize in JavaScript, React, and Next.js—and I love making things feel smooth, fast, and just a little bit delightful.",
-          "I’m big on clean UI, good UX, and writing code that doesn’t need a search party to debug.",
-          "Outside of dev work, you'll find me tweaking layouts at 2AM, sipping overpriced coffee, or impulse-buying gadgets I absolutely convinced myself I needed 😅",
-        ],
+          "Hey! I’m Ashish 👋, a full-stack developer who enjoys building scalable web applications and robust backend systems.",
+          "I specialize in JavaScript and TypeScript across React, Next.js, Node.js, and FastAPI, with a strong focus on performance, security, and clean architecture.",
+          "I care deeply about writing maintainable code, designing reliable APIs, and shipping features that actually work in production.",
+          "Outside of development, you’ll usually find me refining system designs, optimizing queries, or experimenting with new tools to make apps faster and smarter 🚀",
+        ],        
       },
     ],
   };
