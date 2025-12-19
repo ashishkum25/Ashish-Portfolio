@@ -370,11 +370,11 @@ const navLinks = [
         subtitle: "Meet the Developer Behind the Code",
         image: "/images/ashish.jpg",
         description: [
-          "Hey! I’m Ashish 👋, a full-stack developer who enjoys building scalable web applications and robust backend systems.",
-          "I specialize in JavaScript and TypeScript across React, Next.js, Node.js, and FastAPI, with a strong focus on performance, security, and clean architecture.",
-          "I care deeply about writing maintainable code, designing reliable APIs, and shipping features that actually work in production.",
-          "Outside of development, you’ll usually find me refining system designs, optimizing queries, or experimenting with new tools to make apps faster and smarter 🚀",
-        ],        
+          "Hey! I’m Ashish 👋, a full-stack developer who loves building scalable web apps and solid backend systems.",
+          "I work across React, Next.js, Node.js, and FastAPI using JavaScript and TypeScript, with a focus on clean, high-performance code.",
+          "I enjoy designing reliable APIs and shipping features that actually hold up in production.",
+          "When not coding, I’m optimizing systems or experimenting with tools to make apps faster 🚀",
+        ],              
       },
     ],
   };
