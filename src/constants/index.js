@@ -74,29 +74,31 @@ const navLinks = [
     },
   ];
   
-  const blogPosts = [
+  const experiencePosts = [
     {
       id: 1,
-      date: "Sep 2, 2025",
-      title:
-        "TypeScript Explained: What It Is, Why It Matters, and How to Master It",
-      image: "/images/blog1.png",
-      link: "https://jsmastery.com/blog/typescript-explained-what-it-is-why-it-matters-and-how-to-master-it",
+      date: "Dec 2024 – Jan 2025",
+      title: `Full Stack Developer Intern — EsyaSoft Technologies
+             • Built responsive Admin UI using React with component-based architecture
+             • Integrated frontend with secure backend APIs and state management
+             • Optimized SQL queries and implemented secure data handling for production`,
+      image: "/images/experience1.jpeg",
+      link: "https://drive.google.com/file/d/1XASkT1aG7fm6ZEFgwiH4_3T8pfvdISX0/view?usp=drive_link",
     },
-    {
-      id: 2,
-      date: "Aug 28, 2025",
-      title: "The Ultimate Guide to Mastering Three.js for 3D Development",
-      image: "/images/blog2.png",
-      link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-three-js-for-3d-development",
-    },
-    {
-      id: 3,
-      date: "Aug 15, 2025",
-      title: "The Ultimate Guide to Mastering GSAP Animations",
-      image: "/images/blog3.png",
-      link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-gsap-animations",
-    },
+    // {
+    //   id: 2,
+    //   date: "Aug 28, 2025",
+    //   title: "The Ultimate Guide to Mastering Three.js for 3D Development",
+    //   image: "/images/blog2.png",
+    //   link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-three-js-for-3d-development",
+    // },
+    // {
+    //   id: 3,
+    //   date: "Aug 15, 2025",
+    //   title: "The Ultimate Guide to Mastering GSAP Animations",
+    //   image: "/images/blog3.png",
+    //   link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-gsap-animations",
+    // },
   ];
   
   const techStack = [
@@ -221,7 +223,7 @@ const navLinks = [
     navLinks,
     navIcons,
     dockApps,
-    blogPosts,
+    experiencePosts,
     techStack,
     socials,
     photosLinks,
