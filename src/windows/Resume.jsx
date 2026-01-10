@@ -22,17 +22,17 @@ const Resume = () => {
             </a>
         </div>
 
-        {/* //For single page Resume
         <Document file="files/resume.pdf">
             <Page pageNumber={1} renderTextLayer renderAnnotationLayer />
-        </Document> */}
+        </Document>
 
-        <div style={{ maxHeight: "80vh", overflowY: "auto" }}>
+        {//For Double page Resume
+        /* <div style={{ maxHeight: "80vh", overflowY: "auto" }}>
             <Document file="files/resume.pdf">
                 <Page pageNumber={1} renderTextLayer renderAnnotationLayer />
                 <Page pageNumber={2} renderTextLayer renderAnnotationLayer />
             </Document>
-        </div>
+        </div> */}
 
     </>
   );
